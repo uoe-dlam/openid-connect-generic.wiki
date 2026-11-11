@@ -77,6 +77,8 @@ Please make sure you do not include any `git` related folders and files.
 
 `define( 'OIDC_IDENTIFY_WITH_USERNAME', true );`
 
-Set up OpenID on main blogs blog and set:
+Set up OpenID on main blogs dashboard (Settings --> OpenID Connect Client) and set:
 * Nickname Key: `name`
 * Display Name Formatting: `{name}`
+
+and leave the rest of the options unchanged.
