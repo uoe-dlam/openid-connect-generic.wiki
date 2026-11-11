@@ -15,7 +15,7 @@ Here is a list of changes made to the original plug-in ([details in PR #1](https
   * 'identify_with_username' => 'OIDC_IDENTIFY_WITH_USERNAME',
 * Client secret has been removed from being displayed on the plug-in page,
 * Client secret is stored in an external file (a change requires raising a Unidesk call),
-* The redirect uri has been set to the main blog (site): `get_admin_url( get_main_site_id() )`,
+* The redirect uri has been set to the main blog (site): `$redirect_uri = get_admin_url( get_main_site_id() ) . 'admin-ajax.php?action=openid-connect-authorize';`,
 * The discovery form (Quick Setup: Import from Discovery Document) has been removed,
 * The plug-in setup form is only available in the main blog site dashboard.
 
