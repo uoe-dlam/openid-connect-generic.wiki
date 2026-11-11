@@ -76,3 +76,7 @@ Please make sure you do not include any `git` related folders and files.
 `define( 'OIDC_IDENTITY_KEY', 'unique_name' );`
 
 `define( 'OIDC_IDENTIFY_WITH_USERNAME', true );`
+
+set up openid on main blogs blog and set:
+*     Nickname Key: `name`
+*     Display Name Formatting: `{name}`
