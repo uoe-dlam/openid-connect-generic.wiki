@@ -17,7 +17,7 @@ Here is a list of changes made to the original plug-in ([details in PR #1](https
 * Client secret is stored in an external file (a change requires raising a Unidesk call),
 * The redirect uri has been set to the main blog (site): `get_admin_url( get_main_site_id() )`,
 * The discovery form (Quick Setup: Import from Discovery Document) has been removed,
-* The plug-in setup form is only available in the main blog dashboard.
+* The plug-in setup form is only available in the main blog site dashboard.
 
 # Build plugin
 
