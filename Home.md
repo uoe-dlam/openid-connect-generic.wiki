@@ -1,6 +1,6 @@
 This repository is a fork of [openid-connect-generic](https://github.com/oidc-wp/openid-connect-generic) WordPress plug-in.
 
-It contains some changes to support its use in the University Of Edinburgh Blogging platform.
+It contains some changes to support its use in the University of Edinburgh Blogging platform.
 
 # Changes
 
@@ -25,3 +25,5 @@ To get plug-in build for the WordPress please run:
 * `npm run grunt build-dist`
 
 This will then update the content of the `dist` directory with the latest changes.
+
+Please zip the content of this directory as `daggerhart-openid-connect-generic.zip` and upload to the Blogs platform with standard WordPress upload plugi form.
