@@ -45,7 +45,6 @@ Please make sure you do not include any `git` related folders and files.
 `define('OIDC_CLIENT_SECRET', getenv('OIDC_CLIENT_SECRET'));`
 
 `// Required: IDP endpoints`
-
 `define('OIDC_ENDPOINT_LOGIN_URL', 'https://login.microsoftonline.com/[YOUR TENANT ID]/oauth2/authorize?domain_hint=ed.ac.uk');`
 `define('OIDC_ENDPOINT_USERINFO_URL', 'https://login.microsoftonline.com/YOUR TENANT ID]/openid/userinfo');`
 `define('OIDC_ENDPOINT_TOKEN_URL', 'https://login.microsoftonline.com/YOUR TENANT ID]/oauth2/token');`
