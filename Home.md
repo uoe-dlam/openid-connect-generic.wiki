@@ -35,10 +35,7 @@ Please make sure you do not include any `git` related folders and files.
 
 # Example of wp-config.php entry:
 
-`// Define connection details for the openid-connect-generic plugin`
-
-`define('OIDC_CLIENT_ID', '[YOUR CLIENT ID]');`
-
+`define('OIDC_CLIENT_ID', '[YOUR CLIENT ID]'); `
 `define('OIDC_CLIENT_SECRET', getenv('OIDC_CLIENT_SECRET'));`
 
 `define('OIDC_ENDPOINT_LOGIN_URL', 'https://login.microsoftonline.com/[YOUR TENANT ID]/oauth2/authorize?domain_hint=ed.ac.uk');`
