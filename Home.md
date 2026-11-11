@@ -2,6 +2,8 @@ This repository is a fork of [openid-connect-generic](https://github.com/oidc-wp
 
 It contains some changes to support its use in the University of Edinburgh Blogging platform.
 
+**Please update the repository Wiki pages when making changes to this file.**
+
 # Changes
 
 Here is a list of changes made to the original plug-in ([details in PR #1](https://github.com/uoe-dlam/openid-connect-generic/pull/1)):
