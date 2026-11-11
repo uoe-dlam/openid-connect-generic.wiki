@@ -26,4 +26,6 @@ To get plug-in build for the WordPress please run:
 
 This will then update the content of the `dist` directory with the latest changes.
 
-Please zip the content of this directory as `daggerhart-openid-connect-generic.zip` and upload to the Blogs platform with standard WordPress upload plug-in form. The decompressed folder name should be `daggerhart-openid-connect-generic`.
+Please zip the content of this directory as `daggerhart-openid-connect-generic.zip` and upload to the Blogs platform with standard WordPress upload plug-in form. 
+
+**The decompressed folder name should be `daggerhart-openid-connect-generic`.**
