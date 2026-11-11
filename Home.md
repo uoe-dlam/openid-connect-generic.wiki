@@ -23,3 +23,5 @@ Here is a list of changes made to the original plug-in ([details in PR #1](https
 
 To get plug-in build for the WordPress please run:
 * `npm run grunt build-dist`
+
+This will then update the content of the `dist` directory with the latest changes.
