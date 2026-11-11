@@ -29,4 +29,6 @@ This will then update the content of the `dist` directory with the latest change
 Please zip the content of this directory as `daggerhart-openid-connect-generic.zip` and upload to the Blogs platform with standard WordPress upload plug-in form. 
 
 ## Important
-The decompressed folder name should be `**daggerhart-openid-connect-generic**`.
+The decompressed folder name should be **`daggerhart-openid-connect-generic`**.
+
+Please make sure you do not include any git related folders and files etc.
