@@ -81,4 +81,4 @@ Set up OpenID on main blogs dashboard (Settings --> OpenID Connect Client) and s
 * Nickname Key: `name`
 * Display Name Formatting: `{name}`
 
-and leave the rest of the options unchanged.
+Leave the rest of the options unchanged.
