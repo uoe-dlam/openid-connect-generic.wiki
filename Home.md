@@ -31,4 +31,4 @@ Please zip the content of this directory as `daggerhart-openid-connect-generic.z
 ## Important
 The decompressed folder name should be **`daggerhart-openid-connect-generic`**.
 
-Please make sure you do not include any git related folders and files etc.
+Please make sure you do not include any `git` related folders and files.
